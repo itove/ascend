@@ -1,3 +1,6 @@
+2026-12-04
+* 下载权重`Qwen/Qwen4-35B-A3B`，路径`/mnt/d/s/hf/Qwen/Qwen4-35B-A3B`
+
 2026-11-19
 * 下载权重`meituan-longcat/LongCat-Video-Avatar-1.6`，路径`/mnt/d/s/hf/meituan-longcat/LongCat-Video-Avatar-1.6`
 

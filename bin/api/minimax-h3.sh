@@ -3,17 +3,20 @@
 # vim:ft=bash
 
 ############### Variables ###############
+. .env.local
 
 ############### Functions ###############
 
 ############### Main Part ###############
 BASE_URL=${BASE_URL:-"http://172.20.116.200"}
 PORT=${PORT:-8020}
-ENDPOINT="$BASE_URL:$PORT/v1/videos/sync"
+ENDPOINT="$BASE_URL:$PORT/v1/videos"
 PROMPT="a beautiful woman in red dress dancing on the beach"
 HDR_FILE=$(mktemp)
 
 curl -sS -D "$HDR_FILE" -X POST "${ENDPOINT}" \
+    --header "Authorization: Bearer $API_KEY" \
+  -F "model=minimax-h3" \
   -F "prompt=${PROMPT}" \
   -F 'width=1344' \
   -F 'height=768' \
