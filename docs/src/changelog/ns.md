@@ -2,6 +2,8 @@
 * 下载权重`Eco-Tech/Qwen4-35B-A3B-w4a8`，路径`/mnt/d/s/modelscope/Eco-Tech/Qwen4-35B-A3B-w4a8`
 
 * 删除权重`MiniMaxAI/MiniMax-M2.5`，路径`/mnt/d/s/hf/MiniMaxAI/MiniMax-M2.5/`
+* 删除权重`moonshotai/Kimi-K2.5`，路径`/mnt/d/s/hf/moonshotai/Kimi-K2.5`
+* 删除权重`moonshotai/Kimi-K3`，路径`/mnt/d/s/hf/moonshotai/Kimi-K3`
 * 删除权重`Qwen/Qwen3.5-0.8B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-0.8B`
 * 删除权重`Qwen/Qwen3.5-122B-A10B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-122B-A10B`
 * 删除权重`Qwen/Qwen3.5-27B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-27B`
