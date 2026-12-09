@@ -24,6 +24,10 @@
 - [MindSpeed-LLM](https://gitcode.com/Ascend/MindSpeed-LLM)
 - [昇腾开源文档中心](https://ascend.github.io/docs/)
 
+## 固件与驱动
+- [固件与驱动](https://www.hiascend.com/hardware/firmware-drivers?ids=d802%2C29dc36143a4646c88d98aefaf7b56845%2C31%2CAArch64%2Coffline_run_file)
+- [旧版固件与驱动](https://www.hiascend.com/hardware/firmware-drivers/old/community)
+
 ## MindIE
 - [MindIE](https://www.hiascend.com/document/detail/zh/mindie/)
 - [MindIE镜像](https://www.hiascend.com/developer/ascendhub/detail/af85b724a7e5469ebd7ea13c3439d48f)
