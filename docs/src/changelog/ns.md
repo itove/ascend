@@ -1,5 +1,7 @@
 2026-12-09
 * 下载权重`Eco-Tech/Qwen4-35B-A3B-w4a8`，路径`/mnt/d/s/modelscope/Eco-Tech/Qwen4-35B-A3B-w4a8`
+* 下载权重`Eco-Tech/DeepSeek-V4.1-Flash-1017-w4a8`，路径`/mnt/d/s/modelscope/Eco-Tech/DeepSeek-V4.1-Flash-1017-w4a8`
+* 下载权重`tencent/Hy4-flash`，路径`/mnt/d/s/hf/tencent/Hy4-flash`
 
 * 删除权重`MiniMaxAI/MiniMax-M2.5`，路径`/mnt/d/s/hf/MiniMaxAI/MiniMax-M2.5/`
 * 删除权重`moonshotai/Kimi-K2.5`，路径`/mnt/d/s/hf/moonshotai/Kimi-K2.5`
