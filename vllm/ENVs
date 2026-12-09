@@ -13,15 +13,15 @@ echo NODES: $NODES
 echo MODEL_PATH is: $MODEL_PATH
 echo MODEL_NAME is: $MODEL_NAME
 
-declare -A addr
-addr=(
-    [gx1]=172.20.84.67
-    [gx2]=172.20.84.77
-    [gx3]=172.20.84.189
-    [gx4]=172.20.84.50
-)
+# declare -A addr
+# addr=(
+#     [gx1]=172.20.84.67
+#     [gx2]=172.20.84.77
+#     [gx3]=172.20.84.189
+#     [gx4]=172.20.84.50
+# )
+# echo IP is: ${addr[$HOSTNAME]}
 echo hostname is: $HOSTNAME
-echo IP is: ${addr[$HOSTNAME]}
 
 echo export ENVs
 
