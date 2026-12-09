@@ -1,4 +1,6 @@
 2026-12-09
+* 下载权重`Eco-Tech/Qwen4-35B-A3B-w4a8`，路径`/mnt/d/s/modelscope/Eco-Tech/Qwen4-35B-A3B-w4a8`
+
 * 删除权重`MiniMaxAI/MiniMax-M2.5`，路径`/mnt/d/s/hf/MiniMaxAI/MiniMax-M2.5/`
 * 删除权重`Qwen/Qwen3.5-0.8B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-0.8B`
 * 删除权重`Qwen/Qwen3.5-122B-A10B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-122B-A10B`
