@@ -1,3 +1,17 @@
+2026-12-09
+* 删除权重`MiniMaxAI/MiniMax-M2.5`，路径`/mnt/d/s/hf/MiniMaxAI/MiniMax-M2.5/`
+* 删除权重`Qwen/Qwen3.5-0.8B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-0.8B`
+* 删除权重`Qwen/Qwen3.5-122B-A10B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-122B-A10B`
+* 删除权重`Qwen/Qwen3.5-27B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-27B`
+* 删除权重`Qwen/Qwen3.5-2B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-2B`
+* 删除权重`Qwen/Qwen3.5-35B-A3B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-35B-A3B`
+* 删除权重`Qwen/Qwen3.5-397B-A17B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-397B-A17B`
+* 删除权重`Qwen/Qwen3.5-4B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-4B`
+* 删除权重`Qwen/Qwen3.5-9B`，路径`/mnt/d/s/hf/Qwen/Qwen3.5-9B`
+* 删除权重`Qwen/Qwen3.6-27B`，路径`/mnt/d/s/hf/Qwen/Qwen3.6-27B`
+* 删除权重`Qwen/Qwen3.6-35B-A3B`，路径`/mnt/d/s/hf/Qwen/Qwen3.6-35B-A3B`
+* 删除权重`Qwen/Qwen3.8-Flash-Next`，路径`/mnt/d/s/hf/Qwen/Qwen3.8-Flash-Next`
+
 2026-12-04
 * 下载权重`Qwen/Qwen4-35B-A3B`，路径`/mnt/d/s/hf/Qwen/Qwen4-35B-A3B`
 
