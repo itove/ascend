@@ -1,3 +1,6 @@
+2026-12-18
+* 下载权重`Eco-Tech/DeepSeek-V4.1-Flash-1214-w4a8`，路径`/mnt/d/s/modelscope/Eco-Tech/DeepSeek-V4.1-Flash-1214-w4a8`
+
 2026-12-09
 * 下载 docker 镜像`/mnt/d/s/docker_images/vllm-ascend-qwen4-35b-a3b.tar`
 
