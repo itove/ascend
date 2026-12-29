@@ -6,7 +6,6 @@ set -e
 
 . /s/ascend/vllm/ENVs
 
-export VLLM_USE_V2_MODEL_RUNNER=0
 export VLLM_ENGINE_READY_TIMEOUT_S=36000
 export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
 export HCCL_BUFFSIZE=1024
@@ -44,7 +43,6 @@ vllm serve "$MODEL_PATH" \
             "enable_static_kernel":false
         },
         "enable_cpu_binding":true,
-        "enable_dsa_cp":true,
         "enable_flashcomm1":true,
         "multistream_overlap_shared_expert": true
     }'
