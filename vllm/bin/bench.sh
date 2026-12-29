@@ -3,6 +3,7 @@
 # vim:ft=bash
 
 # . /s/ascend/vllm/ENVs
+export HF_HUB_OFFLINE=1
 
 baseurl=${1:-https://ai.zxaicc.com}
 #host=${1:-127.0.0.1}
@@ -17,9 +18,12 @@ key="$3"
 # --random-prefix-len 12000
     #--host $host \
     #--port $port \
+
+    #--model $model_path \
+    #--served-model-name $model_name \
 vllm bench serve \
-    --served-model-name $model_name \
-    --model $model_path \
+    --model $model_name \
+    --tokenizer "$model_path" \
     --base-url $baseurl \
     --backend openai-chat \
     --endpoint /v1/chat/completions \
