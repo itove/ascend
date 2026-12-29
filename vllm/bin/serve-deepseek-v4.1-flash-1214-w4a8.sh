@@ -2,19 +2,18 @@
 #
 # vim:ft=bash
 
-set -e
+set -euo pipefail
 
 . /s/ascend/vllm/ENVs
 
 export VLLM_ENGINE_READY_TIMEOUT_S=36000
 export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
-export HCCL_BUFFSIZE=1024
+export HCCL_BUFFSIZE=256
 export HCCL_OP_EXPANSION_MODE="AIV"
 
 export OMP_PROC_BIND=false
-export OMP_NUM_THREADS=10
+export OMP_NUM_THREADS=4
 
-    # --async-scheduling \
         # "enable_shared_expert_dp":true,
 vllm serve "$MODEL_PATH" \
     --host 0.0.0.0 \
@@ -32,17 +31,20 @@ vllm serve "$MODEL_PATH" \
     --tool-call-parser deepseek_v41 \
     --enable-auto-tool-choice \
     --safetensors-load-strategy lazy \
-    --model-loader-extra-config='{"enable_multithread_load": true, "num_threads": 128}' \
+    --model-loader-extra-config='{"enable_multithread_load": true, "num_threads": 16}' \
     --quantization ascend \
     --block-size 128 \
-    --speculative-config '{"num_speculative_tokens": 7,"method": "dspark","draft_sample_method":"greedy","enforce_eager": true}' \
+    --speculative-config '{"num_speculative_tokens": 3,"method": "dspark","draft_sample_method":"greedy","enforce_eager": false}' \
     --compilation-config '{"cudagraph_mode":"FULL_DECODE_ONLY"}' \
+    --async-scheduling \
     --additional-config '{
         "ascend_compilation_config":{
             "enable_npugraph_ex":true,
-            "enable_static_kernel":false
+            "enable_static_kernel":true
         },
         "enable_cpu_binding":true,
         "enable_flashcomm1":true,
         "multistream_overlap_shared_expert": true
-    }'
+    }' \
+    2>&1 | tee /s/public/logs/$MODEL_NAME.$(date +%Y%m%d%H%M%S).log
+    #> /s/public/logs/$MODEL_NAME.$(date +%Y%m%d%H%M%S).log 2>&1
