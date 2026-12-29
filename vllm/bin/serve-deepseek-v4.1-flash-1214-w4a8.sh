@@ -40,7 +40,7 @@ vllm serve "$MODEL_PATH" \
     --additional-config '{
         "ascend_compilation_config":{
             "enable_npugraph_ex":true,
-            "enable_static_kernel":true
+            "enable_static_kernel":false
         },
         "enable_cpu_binding":true,
         "enable_flashcomm1":true,

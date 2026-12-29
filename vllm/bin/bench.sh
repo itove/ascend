@@ -32,4 +32,5 @@ vllm bench serve \
     --num-warmups 10 \
     --header "Authorization=Bearer $key" \
     --save-result \
-    --result-dir /s/public/bench/
+    --result-dir /s/public/bench/ \
+    2>&1 | tee /s/public/bench/bench-$model_name.$(date +%Y%m%d%H%M%S).log
