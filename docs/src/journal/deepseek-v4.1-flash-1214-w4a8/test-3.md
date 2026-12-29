@@ -1,11 +1,11 @@
 # test-1
 
 ## Environment
-CANN :9.2.1
-Firmware: 9.2.0.2.200
-Driver: 26.2.rc1
+# CANN :9.2.1
+# Firmware: 9.2.0.2.200
+# Driver: 26.2.rc1
 
-## 
+## Run
 ```
 CONTAINER_NAME=deepseek-v4.1-flash-1214 DOCKER_IMAGE_TAG=v0.35.0rc1 /mnt/s/ascend/vllm/bin/docker-run.sh
 ```
