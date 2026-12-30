@@ -29,7 +29,7 @@ vllm bench serve \
     --endpoint /v1/chat/completions \
     --dataset-name random \
     --num-prompts 1000 \
-    --request-rate 5 \
+    --request-rate inf \
     --max-concurrency 32 \
     --random-input-len 16000 \
     --random-output-len 2048 \
